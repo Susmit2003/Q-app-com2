@@ -1,0 +1,32 @@
+<div class="section-header">Statistics</div>
+<div class="stats-grid" *ngIf="stats$ | async as stats">
+  <div class="stat-card">
+    <div class="stat-icon">🔥</div>
+    <div class="stat-info">
+      <span class="stat-value">100</span>
+      <span class="stat-label">Day Streak</span>
+    </div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-icon">⚡</div>
+    <div class="stat-info">
+      <span class="stat-value">{{stats.total_xp}}</span>
+      <span class="stat-label">Total XP</span>
+    </div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-icon">🛡️</div>
+    <div class="stat-info">
+      <span class="stat-value">{{stats.current_league}}</span>
+      <span class="stat-label">Current League</span>
+    </div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-icon">🎯</div>
+    <div class="stat-info">
+      <span class="stat-value">{{stats.top_accuracy}}</span>
+      <span class="stat-label">Top Accuracy</span>
+    </div>
+  </div>
+</div>
+

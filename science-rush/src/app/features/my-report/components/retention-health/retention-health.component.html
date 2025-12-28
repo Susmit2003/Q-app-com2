@@ -1,0 +1,30 @@
+<div class="retention-wrapper" *ngIf="health$ | async as data">
+  
+  <ng-container *ngIf="data.hasData; else noData">
+    <div class="radial-progress" 
+         [style.background]="getGradient(data.overallRetention)">
+      <div class="inner-circle">
+        <span class="score">{{ data.overallRetention }}%</span>
+        <span class="label">Retention</span>
+      </div>
+    </div>
+
+    <div class="info">
+      <h4 [class]="data.healthStatus.toLowerCase()">Status: {{ data.healthStatus }}</h4>
+      <p>{{ data.insight }}</p>
+    </div>
+  </ng-container>
+
+  <ng-template #noData>
+    <div class="radial-progress gray">
+      <div class="inner-circle">
+        <span class="score" style="font-size: 1.5rem;">⏳</span>
+      </div>
+    </div>
+    <div class="info">
+      <h4 class="calculating">Status: Calculating...</h4>
+      <p>{{ data.insight }}</p>
+    </div>
+  </ng-template>
+
+</div>

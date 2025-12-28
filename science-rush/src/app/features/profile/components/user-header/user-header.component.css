@@ -1,0 +1,186 @@
+/* top-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid var(--border-grey);
+    height: 9vh;
+    background-color: #1899d6;
+  }
+  
+  .nav-title {
+    font-size: 19px;
+    font-weight: 800;
+    color: var(--text-grey);
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+  }
+  
+  .icon-btn {
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: var(--primary-blue);
+    transition: opacity 0.2s;
+  }
+  
+  .icon-btn:hover { opacity: 0.8; }
+  
+  /* --- Profile Header Section --- */
+  /*
+  .profile-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 30px;
+    background-color:rgb(193, 130, 130);
+    padding-bottom: 30px;
+  }
+  
+  .avatar-wrapper {
+    position: relative;
+    margin-bottom: 16px;
+    margin-top: -8vh;
+  }
+  
+  .avatar-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 4px solid var(--border-grey);
+    background-color: var(--bg-grey);
+  }
+  
+  .flag-badge {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    background: var(--primary-blue);
+    color: white;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 3px solid var(--white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+  }
+  
+  .user-name {
+    font-size: 26px;
+    font-weight: 800;
+    margin: 0;
+    line-height: 1.2;
+  }
+  
+  .user-login {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--text-grey);
+    margin: 4px 0 12px;
+  }
+  
+  .join-date {
+    font-size: 14px;
+    color: var(--text-color);
+    font-weight: 600;
+  }
+   */
+
+   /* --- Profile Header Section --- */
+/* --- 1. The Container (Card Style) --- */
+.profile-header {
+  position: relative; /* Needed for the banner positioning */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #FFFFFF; /* Crisp White Card */
+  border-radius: 24px; /* Modern rounded corners */
+  padding-bottom: 30px;
+  margin-bottom: 24px; /* Space below the card */
+  
+  /* The "Float" Shadow */
+  box-shadow: 0 10px 40px rgba(0,0,0,0.06); 
+  overflow: hidden; /* Clips the banner gradient */
+}
+
+/* --- 2. The "Cover Photo" Gradient --- */
+/* This creates the blue top section automatically */
+.profile-header::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; width: 100%;
+  height: 110px; /* Height of the colored banner */
+  background: linear-gradient(135deg, #1CB0F6 0%, #1899D6 100%); /* Modern App Blue */
+}
+
+/* --- 3. Avatar (Overlapping) --- */
+.avatar-wrapper {
+  position: relative;
+  margin-top: 55px; /* Pushes avatar down to half-overlap the banner */
+  margin-bottom: 16px;
+  z-index: 1; /* Sits on top of the banner */
+}
+
+.avatar-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 5px solid #FFFFFF; /* Thick white border blends with card */
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1); /* 3D effect */
+  background-color: #E2E8F0;
+  object-fit: cover;
+}
+
+/* --- 4. Edit Badge --- */
+.flag-badge {
+  position: absolute;
+  bottom: 5px;
+  right: 5px;
+  background: #FFFFFF;
+  color: #1CB0F6; /* Colored Icon */
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 2px solid #F1F5F9; /* Subtle border */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.flag-badge:hover {
+  transform: scale(1.1);
+}
+
+/* --- 5. Typography --- */
+.user-name {
+  font-size: 26px;
+  font-weight: 800;
+  color: #1E293B; /* Dark Blue-Grey (Professional) */
+  margin: 0;
+  line-height: 1.2;
+  letter-spacing: -0.5px;
+}
+
+.user-login {
+  font-size: 16px;
+  font-weight: 600;
+  color: #64748B; /* Medium Grey */
+  margin: 6px 0 12px;
+}
+
+.join-date {
+  font-size: 13px;
+  color: #94A3B8; /* Light Grey */
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  background: #F8FAFC;
+  padding: 6px 12px;
+  border-radius: 20px; /* Pill shape tag */
+}

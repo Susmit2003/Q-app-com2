@@ -1,0 +1,14 @@
+<div class="skills-list" *ngIf="skills$ | async as skills">
+  <div class="skill-item" *ngFor="let skill of skills">
+    <div class="skill-header">
+      <span class="skill-name">{{ skill.skill }}</span>
+      <span class="skill-val">{{ skill.percentage | number:'1.0-0' }}%</span>
+    </div>
+    <div class="progress-bg">
+      <div class="progress-bar" 
+           [style.width.%]="skill.percentage"
+           [style.background-color]="getColor(skill.percentage)">
+      </div>
+    </div>
+  </div>
+</div>

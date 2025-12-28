@@ -1,0 +1,133 @@
+<!-- <div class="report-container fade-in">
+  <header class="report-header">
+    <div class="header-content">
+      <h1>Analytics Dashboard</h1>
+      <p>Track your performance, diagnose weak spots, and optimize retention.</p>
+    </div>
+    <div class="header-actions">
+      <button class="btn-outline">Last 7 Weeks</button>
+    </div>
+  </header>
+
+  <div class="report-grid">
+    <section class="card full-width">
+      <h3>Board Probability Trend</h3>
+      <app-board-probability-trend></app-board-probability-trend>
+    </section>
+
+    <section class="card">
+      <h3>Cognitive Skills (Bloom's)</h3>
+      <app-cognitive-skills></app-cognitive-skills>
+    </section>
+
+    <section class="card">
+      <h3>Retention Health</h3>
+      <app-retention-health></app-retention-health>
+    </section>
+
+    <section class="card full-width">
+      <h3>Root Cause Analysis</h3>
+      <app-root-cause-analysis></app-root-cause-analysis>
+    </section>
+
+    <section class="card full-width">
+      <h3>Topic Diagnostics</h3>
+      <app-topic-diagnostics></app-topic-diagnostics>
+    </section>
+  </div>
+</div> -->
+
+
+
+
+
+<div class="gamified-container fade-in">
+  
+  <header class="game-header">
+    <div class="header-text">
+      <div class="badge-pill">Analytics Arena</div>
+      <h1>Your Learning Stats</h1>
+      <p>Keep your streak alive and master every topic!</p>
+    </div>
+    <img src="assets/images/ui/trophy.svg" alt="Trophy" class="header-mascot floating-anim">
+  </header>
+
+  <div class="game-grid">
+
+    <section class="game-card trend-card full-width">
+      <div class="card-header">
+        <div class="header-icon">
+          <img src="assets/images/mascots/thinking.svg" alt="Thinking Mascot">
+        </div>
+        <div class="header-info">
+          <h3>Progress Trend</h3>
+          <span>Last 7 Weeks Accuracy</span>
+        </div>
+      </div>
+      <div class="card-body">
+        <app-board-probability-trend></app-board-probability-trend>
+      </div>
+    </section>
+
+    <section class="game-card skills-card">
+      <div class="card-header">
+        <div class="header-icon">
+          <img src="assets/images/mascots/happy.svg" alt="Happy Mascot">
+        </div>
+        <div class="header-info">
+          <h3>Brain Power</h3>
+          <span>Bloom's Taxonomy Levels</span>
+        </div>
+      </div>
+      <div class="card-body">
+        <app-cognitive-skills></app-cognitive-skills>
+      </div>
+    </section>
+
+    <section class="game-card retention-card">
+      <div class="card-header">
+        <div class="header-icon">
+          <img src="assets/images/ui/trophy.svg" alt="Retention">
+        </div>
+        <div class="header-info">
+          <h3>Memory Health</h3>
+          <span>Long-term Retention</span>
+        </div>
+      </div>
+      <div class="card-body center-content">
+        <app-retention-health></app-retention-health>
+      </div>
+    </section>
+
+    <section class="game-card rca-card full-width">
+      <div class="card-header">
+        <div class="header-icon">
+          <img src="assets/images/mascots/neutral.svg" alt="Fix This">
+        </div>
+        <div class="header-info">
+          <h3>Problem Solver</h3>
+          <span>Diagnose & Fix Weak Areas</span>
+        </div>
+      </div>
+      <div class="card-body">
+        <app-root-cause-analysis></app-root-cause-analysis>
+      </div>
+    </section>
+
+    <section class="game-card topics-card full-width">
+      <div class="card-header">
+        <div class="header-icon">
+          <img src="assets/images/mascots/happy.svg" alt="Topics">
+        </div>
+        <div class="header-info">
+          <h3>Topic Mastery</h3>
+          <span>Detailed Breakdown</span>
+        </div>
+      </div>
+      <div class="card-body">
+        <app-topic-diagnostics></app-topic-diagnostics>
+      </div>
+    </section>
+
+  </div>
+</div>
